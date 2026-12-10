@@ -1,0 +1,30 @@
+# Python
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Scratch files của agent (script tạm, screenshot)
+.tmp/
+.superpowers/
+.playwright-mcp/
+
+# Sandbox runtime của các demo (file do agent ghi sau approval, SQLite từ demo 04)
+backend/data/
+config/pricing.json

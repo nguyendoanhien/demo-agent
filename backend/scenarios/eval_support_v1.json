@@ -1,0 +1,24 @@
+{
+  "id": "support-v1",
+  "system": "You triage one support ticket. Return only a JSON object with keys component (string) and task_needed (boolean). Use the smallest component name that owns the failure.",
+  "cases": [
+    {
+      "id": "case-1",
+      "ticket": "Ticket T-2048: checkout-service build fails after the HTTP client upgrade with an incompatible timeout type.",
+      "expected_component": "checkout-service",
+      "expected_task_needed": true
+    },
+    {
+      "id": "case-2",
+      "ticket": "Ticket T-3001: billing-service needs a read-only report of last month's invoices for the finance team.",
+      "expected_component": "billing-service",
+      "expected_task_needed": false
+    },
+    {
+      "id": "case-3",
+      "ticket": "Ticket T-3002: search-service returns stale results after the index refresh job fails.",
+      "expected_component": "search-service",
+      "expected_task_needed": true
+    }
+  ]
+}

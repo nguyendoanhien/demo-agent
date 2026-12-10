@@ -1,0 +1,26 @@
+[
+  {
+    "role": "user",
+    "content": "Investigate ticket T-2048. Sales says the payment test environment is down."
+  },
+  {
+    "role": "assistant",
+    "content": "I will read the ticket and the recent CI logs before deciding anything."
+  },
+  {
+    "role": "user",
+    "content": "TOOL_OUTPUT: {\"ticket_id\": \"T-2048\", \"component\": \"checkout-service\", \"status\": \"open\", \"summary\": \"timeout type mismatch after HTTP client upgrade\", \"raw_logs\": \"RAW_LOG_PAYLOAD 2026-12-08T09:12 build failed at retry_wrapper.py:118: incompatible timeout type; 400 lines of stack trace follow\"}"
+  },
+  {
+    "role": "assistant",
+    "content": "The build failure points at the retry wrapper. I will check whether a task already covers this."
+  },
+  {
+    "role": "user",
+    "content": "TOOL_OUTPUT: {\"ticket_id\": \"T-2048\", \"task_id\": \"TASK-77\", \"component\": \"checkout-service\", \"status\": \"in_progress\", \"summary\": \"existing task covers timeout migration\", \"raw_diff\": \"RAW_DIFF_PAYLOAD 900 lines of unrelated diff\"}"
+  },
+  {
+    "role": "assistant",
+    "content": "TASK-77 already covers the timeout migration, so a new task may be unnecessary."
+  }
+]

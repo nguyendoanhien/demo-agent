@@ -1,0 +1,16 @@
+{
+  "t-2048": {
+    "ticket_id": "T-2048",
+    "user_id": "u-101",
+    "title": "Checkout build fails after dependency upgrade",
+    "body": "After upgrading the HTTP client, checkout-service fails at build time. The error points at the retry wrapper and mentions an incompatible timeout type. Sales says the payment test environment is down.",
+    "component": "checkout-service"
+  },
+  "t-2049": {
+    "ticket_id": "T-2049",
+    "user_id": "u-101",
+    "title": "Something is off with the dashboard",
+    "body": "The dashboard feels slow sometimes and one chart looks wrong. Can someone take a look and fix it?",
+    "component": "unknown"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "candidate",
+  "model": "claude-opus-5-5",
+  "prompt_version": "support_v2",
+  "max_tokens": 2048,
+  "effort": "medium"
+}

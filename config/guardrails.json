@@ -1,0 +1,5 @@
+{
+  "input_screen_model": "claude-haiku-5-5",
+  "input_screen_effort": "low",
+  "input_screen_max_tokens": 256
+}
